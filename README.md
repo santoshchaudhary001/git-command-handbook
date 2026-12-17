@@ -85,6 +85,6 @@ git add . ------------------>
         - git checkout filename       # undo changes in a file 
         - git reset HEAD1             # undo last commit
 
-Note: Does not track empyt folder by git. 
+Note: Does not track empyt folder by git.. 
 
  
